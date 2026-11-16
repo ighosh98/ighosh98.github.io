@@ -47,7 +47,7 @@ layout: default
           <li> Migrated repair systems to a fault-tolerant graph implementation to help reduce repair times by 37% and reduced average time to detection by 28%. This re-design was required to support the complexity of rack scale systems. Worked with Data Center teams to build and expand the required systems to support xx new regions and scale capacity by yyyy%.</li>
           <li> Defined new escalation paths for customers to report issues with the Ultraserver fleet. Built automated reconciliation systems to improve AWS fleet monitoring solutions. Built guardrails to detect false-positives to balance monetization and fleet quality.</li>
           <li> Built monitoring solutions for rack scale E/W HPC networking protocols like EFA to measure and detect performance regressions. Having worked with the VPC networking team in the past, I was able to drive cross org initiatives to optimise data center processes that reduced the packet drop rates for customers running cross rack training workloads by 3%. </li> 
-          <li> Worked on the networking control plane that supported HPC protocols like EFA. My work was focused on noisy neighbor detection, performance measurement and optimising memory utilisation on the networking submodule running on the Nitro Card. **Every network packet interacting with AWS flowed through this module(For context, AWS serves >30% of public internet traffic).** </li>
+          <li> Worked on the networking control plane that supported HPC protocols like EFA. My work was focused on noisy neighbor detection, performance measurement and optimising memory utilisation on the networking submodule running on the Nitro Card. <strong>Every network packet interacting with AWS flowed through this module (For context, AWS serves &gt;30% of public internet traffic).</strong> </li>
         </ul>
       </div>
     </div>
@@ -63,7 +63,7 @@ layout: default
           <li>Led New Product Introduction (NPI) launches for key GPU and TPU clusters including A3 Ultra, A4, A4X, and TPU v6e. Received multiple peer and spot bonuses for improving platform reliability and customer onboarding/support workflows.</li>
           <li>Built managed Kubernetes and Slurm orchestration platforms for massive AI training workloads. Developed solutions for optimizing reliability, observability, and scale testing.</li>
           <li>Designed scheduling allocations to improve compute utilization across internal teams, receiving recognition from Google leadership.</li>
-          <li>Worked on [developing GPU recipes](https://github.com/ai-hypercomputer/gpu-recipes) for model fine tuning use cases that help drive GCP adoption for small and medium business use cases.
+          <li>Worked on <a href="https://github.com/ai-hypercomputer/gpu-recipes" target="_blank">developing GPU recipes</a> for model fine tuning use cases that help drive GCP adoption for small and medium business use cases.</li>
         </ul>
       </div>
     </div>
