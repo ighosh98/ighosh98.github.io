@@ -7,7 +7,7 @@ layout: default
   <img class="profile-pic" src="{{ '/images/profile.jpg' | relative_url }}" alt="Indraneel Ghosh">
   <h1>Indraneel Ghosh</h1>
   <p>I currently work on various aspects of fleet quality and reliability for all AWS EC2 GPU UltraServers products. Prior to this, I led efforts related to building Kubernetes and Slurm AI Hypercomputer platforms at Google with a focus on running distributed training and inference workloads on GPU and TPU clusters. I have experience building and scaling consumer video platforms from my first stint at Amazon where I worked on expanding installment based payment method accessibility and scaling an ads-powered streaming service from 0 to 2 million+ DAU. I worked on content/ad recommendation systems, video streaming, and payments systems to support various growth initiatives for Amazon's video services (Prime Video, MX Player). I graduated in Computer Science from BITS Pilani (Class of 2021).</p>
-  
+
   <h3>Profile Info</h3>
   <ul class="info-list">
     <li><strong>Email:</strong> <span>indraneel.ghosh1998@gmail.com</span></li>
@@ -34,7 +34,7 @@ layout: default
 <section class="section" id="experience">
   <h2>Experience</h2>
   <div class="timeline">
-    
+
     <div class="timeline-item">
       <div class="timeline-header">
         <span class="timeline-title">Software Engineer</span>
@@ -43,10 +43,11 @@ layout: default
       <div class="timeline-subtitle">AWS &middot; Seattle, USA</div>
       <div class="timeline-content">
         <ul>
-          <li>Improved fleetwide anomaly detection and monitoring systems to reduce the number of reported false positives and negatives. Introduced the notion of A/B testing based monitoring to arrive at better calibrated health signal development.</li>
+          <li>Improved fleetwide anomaly detection and monitoring systems to reduce the number of reported false positives and negatives. Evangelised A/B testing based monitoring to arrive at better calibrated health signals. These optimisations helped improve fleet utilisation by 5% while not increasing customer escalations.</li>
           <li> Migrated repair systems to a fault-tolerant graph implementation to help reduce repair times by 37% and reduced average time to detection by 28%. This re-design was required to support the complexity of rack scale systems. Worked with Data Center teams to build and expand the required systems to support xx new regions and scale capacity by yyyy%.</li>
-          <li> Defined new escalation paths for customers to report issues with the Ultraserver fleet. Built automated reconciliation systems to improve AWS fleet monitoring solutions. Built guardrails to detect false-positives to balance monetization and fleet quality.</li>
-          <li> Built monitoring solutions for rack scale E/W HPC networking protocols like EFA to measure and detect performance regressions. Having worked with the VPC networking team in the past, I was able to drive cross org initiatives to optimise data center processes that reduced the packet drop rates for customers running cross rack training workloads by 3%. </li> 
+          <li>Built a hardware profiling system to track component coverage for all GPU UltraServers. Used these insights to improve test suite quality to catch regressions earlier.</li>
+          <li>Used profiling, stress, and fault injection on inference and training workloads to separate AWS-owned hardware and firmware failures from customer-owned workload design issues. Improved classification reduced hardware Annual Failure Rate (AFR) by 12% while maintaining the industry's best Mean Time to Failure.</li>
+          <li> Built monitoring solutions for rack scale E/W HPC networking protocols like ROCE and EFA to measure and detect performance regressions. Having worked with the VPC networking team in the past, I was able to drive cross org initiatives to optimise data center processes that reduced the packet drop rates for customers running cross rack training workloads by 3%. </li>
           <li> Worked on the networking control plane with a focus on supporting east-west HPC communication protocols traffic like EFA. My work was focused on building systems for noisy neighbor detection, performance measurement and optimising resource/memory utilisation for EFA the networking submodule running on the Nitro Card. <strong>Every network packet interacting with AWS used this module(For context, AWS serves &gt;30% of public internet traffic).</strong> </li>
         </ul>
       </div>
@@ -62,7 +63,7 @@ layout: default
         <ul>
           <li>Led New Product Introduction (NPI) launches for key GPU and TPU clusters including A3 Ultra, A4, A4X, and TPU v6e. Received multiple peer and spot bonuses for improving platform reliability and customer onboarding/support workflows.</li>
           <li>Built managed Kubernetes and Slurm orchestration platforms for massive AI training workloads. Developed solutions for optimizing reliability, observability, and scale testing.</li>
-          <li>Designed scheduling allocations to improve compute utilization across internal teams, receiving recognition from Google leadership.</li>
+          <li>Designed and implemented the first version of the Topological Aware Job Scheduling algorithm used in Kueue for optimising training workloads on Kubernetes for customers and improving compute utilisation for training workloads of Google's open source LLMs like [maxtext](https://github.com/AI-Hypercomputer/maxtext). Received a spot and peer bonus for this work.</li>
           <li>Worked on <a href="https://github.com/ai-hypercomputer/gpu-recipes" target="_blank">developing GPU recipes</a> for model fine tuning use cases that help drive GCP adoption for small and medium business use cases.</li>
         </ul>
       </div>
